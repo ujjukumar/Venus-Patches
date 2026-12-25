@@ -1,3 +1,13 @@
+## [1.22.0](https://github.com/VenusIsJaded/Venus-Patches/compare/v1.21.1...v1.22.0) (2026-12-25)
+
+### ✨ New Features
+
+* **Discord:** Add `Force Krisp fullband noise cancellation` patch: unlocks Discord's highest-quality Krisp fullband voice noise cancellation on Android phones
+
+### 🔧 Improvements
+
+* **Discord - Keep Bluetooth audio clear in calls:** Support LE Audio devices, guard null routing calls and refresh the setting mid-call
+
 ## [1.21.1](https://github.com/VenusIsJaded/Venus-Patches/compare/v1.21.0...v1.21.1) (2026-11-03)
 
 ### 🐛 Bug Fixes
