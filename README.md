@@ -91,7 +91,8 @@ You can also import `patches-<version>.mpp` from [Releases](https://github.com/V
 | **Quests** | Complete Quests automatically | Finishes video, Play and timed Activity Quests (not achievement Quests) |
 | | Complete badges automatically | **Risky, experimental.** Earns game-time badges in the background |
 | **Advanced** | Unlock Discord experiments | Dev Tools and Experiments in Settings (based on Experiments by maisy) |
-| | Keep Bluetooth audio clear in calls | Keeps headphones in music quality during calls |
+| | Keep Bluetooth audio clear in calls | Keeps headphones in music quality (A2DP / LE Audio) during calls |
+| | Force Krisp fullband noise cancellation | Unlocks Discord's highest-quality Krisp fullband voice noise cancellation on Android phones |
 | | Voice channel options | Join volume, audio output, join chimes and a goodbye sound |
 | | Fake deafen | Look deafened while still hearing the call (by maayan080) |
 
